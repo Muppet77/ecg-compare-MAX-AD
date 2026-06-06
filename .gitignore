@@ -1,0 +1,56 @@
+# Python runtime and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# Local editor and assistant state
+.vscode/
+.idea/
+.codex/
+AGENTS.md
+Microsoft/
+
+# Legacy exploratory and figure-only scripts kept outside the clean repository
+Main.py
+Poprawa.py
+bombel.py
+build_overall_summary_table.py
+make_poster_signal_examples.py
+make_poster_signal_processing_assets.py
+plot_all_bpm_normalized_sync_metrics.py
+plot_org_bar_charts.py
+plot_statistics_input_data.py
+plot_summary_results.py
+plot_welch_psd_by_bpm.py
+statystyki.py
+
+# Raw measurement data and generated analysis outputs
+Pomiary_org/
+analysis_results/
+ecg_bandpower_welch_final/
+ecg_bandpower_welch_gated/
+ecg_bandpower_welch_gated_baseline_max/
+graphify-out/
+
+# Generated tables, plots, reports, and binary arrays
+*.csv
+*.tsv
+*.xlsx
+*.json
+*.html
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+*.npy
+*.npz
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
